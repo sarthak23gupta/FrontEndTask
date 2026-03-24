@@ -1,0 +1,3 @@
+import spiritualImg from "../assets/image.jpg";
+
+<img src={image} alt="spiritual" />
